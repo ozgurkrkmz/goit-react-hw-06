@@ -1,0 +1,18 @@
+.appContainer {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #0a0a0a;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 191, 255, 0.6);
+  font-family: 'Segoe UI', sans-serif;
+  color: #e0f7ff;
+}
+
+.title {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #00bfff;
+  text-shadow: 0 0 10px #00bfff, 0 0 20px #00bfff;
+}

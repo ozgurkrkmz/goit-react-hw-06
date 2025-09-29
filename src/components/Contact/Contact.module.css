@@ -1,0 +1,39 @@
+.contactItem {
+  background: #111;
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 191, 255, 0.4);
+  list-style: none;
+}
+
+.info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+.icon {
+  color: #00bfff;
+  filter: drop-shadow(0 0 5px #00bfff);
+}
+
+.deleteBtn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  background: crimson;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(220, 20, 60, 0.6);
+}
+
+.deleteBtn:hover {
+  background: darkred;
+  box-shadow: 0 0 15px rgba(220, 20, 60, 1);
+}
